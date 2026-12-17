@@ -28,5 +28,4 @@
   <img src="https://www.gitskins.com/api/section/social?username=firman144p&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212722921%3Fu%3Dd15d59799ff6dd64e6c57493906de8f7722e0b1c%26v%3D4" alt="firman144p social visual" />
 </p>
 
-<a href="https://github.com/firman144p">GitHub</a> · <a href="https://firmanpratamaa.my.id/">Website</a>
 
